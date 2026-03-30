@@ -1,10 +1,8 @@
-<!-- ================= INDEX.HTML ================= -->
-<!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jurusan Teknik Elektro</title>
+  <title>Home - Teknik Elektro</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,121 +10,14 @@
     <h2>Teknik Elektro</h2>
     <ul>
       <li><a href="index.html">Home</a></li>
+      <li><a href="jurusan.html">Jurusan</a></li>
       <li><a href="dosen.html">Dosen</a></li>
     </ul>
   </nav>
 
   <section class="hero">
     <h1>Selamat Datang di Jurusan Teknik Elektro</h1>
-    <p>Membangun generasi unggul di bidang teknologi dan rekayasa</p>
-  </section>
-
-  <section class="prodi">
-    <h2>Program Studi</h2>
-    <ul>
-      <li>D4 Teknik Informatika</li>
-      <li>D4 Teknik Listrik</li>
-      <li>D3 Teknik Komputer</li>
-      <li>D3 Teknik Listrik</li>
-    </ul>
+    <p>Website resmi jurusan untuk informasi akademik dan dosen</p>
   </section>
 </body>
 </html>
-
-
-<!-- ================= DOSEN.HTML ================= -->
-<!DOCTYPE html>
-<html lang="id">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dosen</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <nav>
-    <h2>Teknik Elektro</h2>
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="dosen.html">Dosen</a></li>
-    </ul>
-  </nav>
-
-  <section class="dosen">
-    <h1>Profil Dosen</h1>
-    <div class="card">
-      <h3>Marson Budiman</h3>
-      <p>Ketua Jurusan Teknik Elektro</p>
-    </div>
-  </section>
-</body>
-</html>
-
-
-<!-- ================= STYLE.CSS ================= -->
-body {
-  font-family: Arial, sans-serif;
-  margin: 0;
-  background: #f4f4f4;
-}
-
-nav {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background: #0077b6;
-  color: white;
-  padding: 15px 20px;
-}
-
-nav ul {
-  list-style: none;
-  display: flex;
-  gap: 15px;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-}
-
-.hero {
-  text-align: center;
-  padding: 50px 20px;
-  background: #caf0f8;
-}
-
-.prodi {
-  padding: 20px;
-}
-
-.prodi ul {
-  list-style: square;
-}
-
-.dosen {
-  padding: 20px;
-  text-align: center;
-}
-
-.card {
-  background: white;
-  padding: 20px;
-  margin: 20px auto;
-  max-width: 300px;
-  border-radius: 10px;
-  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-}
-
-/* RESPONSIVE */
-@media (max-width: 768px) {
-  nav {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  nav ul {
-    flex-direction: column;
-    width: 100%;
-  }
-}

@@ -1,8 +1,4 @@
-<!-- ================= STYLE.CSS ================= -->
 body {
-  font-family: Arial, sans-serif;
-  margin: 0;
-  background: #f4f4f4;
 }
 
 nav {
@@ -27,7 +23,7 @@ nav a {
 
 .hero {
   text-align: center;
-  padding: 50px 20px;
+  padding: 60px 20px;
   background: #caf0f8;
 }
 
